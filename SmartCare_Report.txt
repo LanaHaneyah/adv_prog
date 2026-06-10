@@ -1,0 +1,15 @@
+SMART CARE REGIONAL CORE TEXT DOCUMENT AUDIT
+Summary: Active System Entity Metrics Log
+
+  - System Trace -> Active Patient Record Name: John Doe (ID: 101)
+  - System Trace -> Active Patient Record Name: ahmad (ID: 101)
+Timestamp Archive: 2026-06-09 | Authorized Root Sign-Off: Sultan Admin
+
+
+SMART CARE REGIONAL CORE TEXT DOCUMENT AUDIT
+Summary: Active System Entity Metrics Log
+
+  - System Trace -> Active Patient Record Name: ahmad (ID: 101)
+Timestamp Archive: 2026-06-09 | Authorized Root Sign-Off: SuperAdmin
+
+

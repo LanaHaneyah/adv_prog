@@ -1,0 +1,32 @@
+<smartCareReport>
+  <header>
+    <title>Hospital System Matrix Extract Dump</title>
+  </header>
+  <dataset>
+    <recordLine>- Medication Log: Blood Pressure Control | Rule: 20mg twice daily [Status: Done]</recordLine>
+    <recordLine>- Lab Analysis: Complete Blood Count (CBC) [Status: Done]</recordLine>
+    <recordLine>- Radiology Image Scan: Chest X-Ray [Status: Pending]</recordLine>
+    <recordLine>- Monitoring Measurement: Blood Pressure Monitoring (BP - Target: 120/80 mmHg) [Status: Pending]</recordLine>
+  </dataset>
+  <footer>
+    <executionDate>2026-06-09</executionDate>
+    <signOffOperator>Admin Khaled</signOffOperator>
+  </footer>
+</smartCareReport>
+
+<smartCareReport>
+  <header>
+    <title>Hospital System Matrix Extract Dump</title>
+  </header>
+  <dataset>
+    <recordLine>- Medication Log: Blood Pressure Control | Rule: 20mg twice daily [Status: Done]</recordLine>
+    <recordLine>- Lab Analysis: Complete Blood Count (CBC) [Status: Done]</recordLine>
+    <recordLine>- Radiology Image Scan: Chest X-Ray [Status: Pending]</recordLine>
+    <recordLine>- Monitoring Measurement: Blood Pressure Monitoring (BP - Target: 120/80 mmHg) [Status: Pending]</recordLine>
+  </dataset>
+  <footer>
+    <executionDate>2026-06-09</executionDate>
+    <signOffOperator>Admin Khaled</signOffOperator>
+  </footer>
+</smartCareReport>
+

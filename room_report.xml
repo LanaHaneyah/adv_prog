@@ -1,0 +1,34 @@
+<smartCareReport>
+  <header>
+    <title>Hospital System Matrix Extract Dump</title>
+  </header>
+  <dataset>
+    <recordLine>- Ward Asset Space Vector -> Room #101 [Private] Space Allocated: 1/1</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #102 [Shared] Space Allocated: 0/2</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #201 [Private] Space Allocated: 0/1</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #202 [Shared] Space Allocated: 0/2</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #103 [Shared] Space Allocated: 0/4</recordLine>
+  </dataset>
+  <footer>
+    <executionDate>2026-06-09</executionDate>
+    <signOffOperator>Admin Khaled</signOffOperator>
+  </footer>
+</smartCareReport>
+
+<smartCareReport>
+  <header>
+    <title>Hospital System Matrix Extract Dump</title>
+  </header>
+  <dataset>
+    <recordLine>- Ward Asset Space Vector -> Room #101 [Private] Space Allocated: 1/1</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #102 [Shared] Space Allocated: 0/2</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #201 [Private] Space Allocated: 0/1</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #202 [Shared] Space Allocated: 0/2</recordLine>
+    <recordLine>- Ward Asset Space Vector -> Room #103 [Shared] Space Allocated: 0/4</recordLine>
+  </dataset>
+  <footer>
+    <executionDate>2026-06-09</executionDate>
+    <signOffOperator>Admin Khaled</signOffOperator>
+  </footer>
+</smartCareReport>
+

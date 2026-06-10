@@ -1,0 +1,7 @@
+>> EVENT [PATIENT ADMITTED SUCCESSFULLY] ID: 1 | Target: Ahmad Hassan | Allocated: Room #101 [Private] Space Allocated: 1/1
+>> EVENT [PERIOD EXTENDED] ID: 1 | Patient: Ahmad Hassan | Old End: 2026-06-15 | New End: 2026-06-20
+>> EVENT [PATIENT DISCHARGED SUCCESSFULLY] ID: 1 | Target: Ahmad Hassan | Allocated: Room #101 [Private] Space Allocated: 0/1
+>> EVENT [PATIENT ADMITTED SUCCESSFULLY] ID: 2 | Target: Ahmad Hassan | Allocated: Room #103 [Shared] Space Allocated: 1/4
+>> EVENT [PATIENT ADMITTED SUCCESSFULLY] ID: 1 | Target: Ahmad Hassan | Allocated: Room #101 [Private] Space Allocated: 1/1
+>> EVENT [PERIOD EXTENDED] ID: 1 | Patient: Ahmad Hassan | Old End: 2026-06-15 | New End: 2026-06-20
+>> EVENT [PATIENT DISCHARGED SUCCESSFULLY] ID: 1 | Target: Ahmad Hassan | Allocated: Room #101 [Private] Space Allocated: 0/1
